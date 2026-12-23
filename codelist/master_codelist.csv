@@ -30724,7 +30724,6 @@ CKID,Chronic kidney disease,CKDU,"Chronic kidney disease, unspecified",either,ph
 CKID,Chronic kidney disease,ESRD,End-stage renal disease,either,physical,renal,snomed_concept,761866001,POS-S Renal (Palliative care Outcome Scale symptom list for end-stage renal disease) score
 CKID,Chronic kidney disease,ESRD,End-stage renal disease,either,physical,renal,snomed_concept,116223007,"Kidney dialysis with complication, without blame"
 CKID,Chronic kidney disease,ESRD,End-stage renal disease,either,physical,renal,snomed_concept,406168002,Dialysis access maintenance
-CKID,Chronic kidney disease,ESRD,End-stage renal disease,either,physical,renal,snomed_concept,88797001,"Renal transplant with complication, without blame"
 CKID,Chronic kidney disease,CKDU,"Chronic kidney disease, unspecified",either,physical,renal,snomed_concept,431857002,CKD stage 4
 CKID,Chronic kidney disease,ESRD,End-stage renal disease,either,physical,renal,snomed_concept,213150003,Kidney transplant failure and rejection
 CKID,Chronic kidney disease,CKDU,"Chronic kidney disease, unspecified",either,physical,renal,snomed_concept,38481006,Nephrosclerosis
@@ -31544,7 +31543,6 @@ CKID,Chronic kidney disease,ESRD,End-stage renal disease,either,physical,renal,s
 CKID,Chronic kidney disease,CKDU,"Chronic kidney disease, unspecified",either,physical,renal,snomed_concept,236418003,Thin basement membrane nephropathy
 CKID,Chronic kidney disease,ESRD,End-stage renal disease,either,physical,renal,snomed_concept,197747000,Renal tubulo-interstitial disorders in transplant rejection
 CKID,Chronic kidney disease,ESRD,End-stage renal disease,either,physical,renal,snomed_concept,46177005,End stage renal failure
-CKID,Chronic kidney disease,ESRD,End-stage renal disease,either,physical,renal,snomed_concept,88797001,"Kidney transplant with complication, without blame"
 CKID,Chronic kidney disease,ESRD,End-stage renal disease,either,physical,renal,snomed_concept,714153000,Chronic kidney disease stage 5 with transplant
 CKID,Chronic kidney disease,ESRD,End-stage renal disease,either,physical,renal,snomed_concept,236580000,Chronic rejection of renal transplant - grade II
 CKID,Chronic kidney disease,ESRD,End-stage renal disease,either,physical,renal,snomed_concept,872481000000106,Stenosis of venous side of dialysis arteriovenous shunt
@@ -32058,7 +32056,6 @@ CKID,Chronic kidney disease,CKDU,"Chronic kidney disease, unspecified",either,ph
 CKID,Chronic kidney disease,CKDU,"Chronic kidney disease, unspecified",either,physical,renal,snomed_description,150315015,Other nephritis and nephrosis NOS
 CKID,Chronic kidney disease,CKDU,"Chronic kidney disease, unspecified",either,physical,renal,snomed_description,48036015,Other specified renal tubulo-interstitial diseases
 CKID,Chronic kidney disease,CKDU,"Chronic kidney disease, unspecified",either,physical,renal,snomed_description,305407013,Incomplete legal abortion with renal failure
-CKID,Chronic kidney disease,ESRD,End-stage renal disease,either,physical,renal,snomed_description,147234011,"Renal transplant with complication, without blame"
 CKID,Chronic kidney disease,CKDU,"Chronic kidney disease, unspecified",either,physical,renal,snomed_description,377987012,Medullary sponge kidney with nephrocalcinosis
 CKID,Chronic kidney disease,ESRD,End-stage renal disease,either,physical,renal,snomed_description,2694386012,Peritoneal dialysis catheter procedure
 CKID,Chronic kidney disease,ESRD,End-stage renal disease,either,physical,renal,snomed_description,2899514018,Repositioning of Tenckhoff catheter
@@ -32098,7 +32095,6 @@ CKID,Chronic kidney disease,ESRD,End-stage renal disease,either,physical,renal,s
 CKID,Chronic kidney disease,CKDU,"Chronic kidney disease, unspecified",either,physical,renal,snomed_description,28322010,Renal rickets
 CKID,Chronic kidney disease,CKDU,"Chronic kidney disease, unspecified",either,physical,renal,snomed_description,1230131018,Minimal change nephrotic syndrome
 CKID,Chronic kidney disease,ESRD,End-stage renal disease,either,physical,renal,snomed_description,349825015,Creation of brachial-cephalic fistula
-CKID,Chronic kidney disease,ESRD,End-stage renal disease,either,physical,renal,snomed_description,147234011,"Kidney transplant with complication, without blame"
 CKID,Chronic kidney disease,ESRD,End-stage renal disease,either,physical,renal,snomed_description,3029715017,Anaemia in end stage renal disease
 CKID,Chronic kidney disease,ESRD,End-stage renal disease,either,physical,renal,snomed_description,2793932016,History of renal transplant
 CKID,Chronic kidney disease,ESRD,End-stage renal disease,either,physical,renal,snomed_description,2792500015,Surgically constructed brachiocephalic arteriovenous fistula
@@ -35468,7 +35464,6 @@ COND,Cardiac conduction system disease,AVNB,Atrioventricular nodal block,either,
 COND,Cardiac conduction system disease,CIED,Presence of Cardiac Implantable Electronic Device,either,physical,cardiovascular,snomed_concept,433844000,Insertion of cardiac biventricular implantable cardioverter defibrillator (ICD) using fluoroscopic guidance
 COND,Cardiac conduction system disease,FBBB,Fascicular and bundle branch block,either,physical,cardiovascular,snomed_concept,30667004,RBBB - Right bundle branch block with left anterior fascicular block
 COND,Cardiac conduction system disease,FBBB,Fascicular and bundle branch block,either,physical,cardiovascular,snomed_concept,698252002,Non-specific intraventricular conduction delay
-COND,Cardiac conduction system disease,CIED,Presence of Cardiac Implantable Electronic Device,either,physical,cardiovascular,snomed_concept,88797001,"Implant of cardiac pacemaker with complication, no blame"
 COND,Cardiac conduction system disease,CIED,Presence of Cardiac Implantable Electronic Device,either,physical,cardiovascular,snomed_concept,3515001,Replacement of pacemaker pulse generator
 COND,Cardiac conduction system disease,ECTO,Premature depolarisation and ectopy,either,physical,cardiovascular,snomed_concept,233892002,Ectopic atrial tachycardia
 COND,Cardiac conduction system disease,ECTO,Premature depolarisation and ectopy,either,physical,cardiovascular,snomed_concept,251175005,Ventricular premature complex
@@ -35732,7 +35727,6 @@ COND,Cardiac conduction system disease,OCON,Other specified conduction system ab
 COND,Cardiac conduction system disease,FBBB,Fascicular and bundle branch block,either,physical,cardiovascular,snomed_description,54685014,Right bundle branch block with left bundle branch block
 COND,Cardiac conduction system disease,OCON,Other specified conduction system abnormalities,either,physical,cardiovascular,snomed_description,2837534014,Congenital long QT syndrome
 COND,Cardiac conduction system disease,CIED,Presence of Cardiac Implantable Electronic Device,either,physical,cardiovascular,snomed_description,63378010,Monitoring of pacemaker
-COND,Cardiac conduction system disease,CIED,Presence of Cardiac Implantable Electronic Device,either,physical,cardiovascular,snomed_description,147234011,"Implant of cardiac pacemaker with complication, no blame"
 COND,Cardiac conduction system disease,AVNB,Atrioventricular nodal block,either,physical,cardiovascular,snomed_description,350475012,Other and unspecified atrioventricular block
 COND,Cardiac conduction system disease,CIED,Presence of Cardiac Implantable Electronic Device,either,physical,cardiovascular,snomed_description,459175010,Seen by cardiac pacemaker technician
 COND,Cardiac conduction system disease,AVNB,Atrioventricular nodal block,either,physical,cardiovascular,snomed_description,89786014,Wenckebach's incomplete AV block
@@ -90573,7 +90567,6 @@ HFCM,Heart failure and cardiomyopathy,HEFA,Heart failure,either,physical,cardiov
 HFCM,Heart failure and cardiomyopathy,HEFA,Heart failure,either,physical,cardiovascular,snomed_concept,200171000000102,Referred by heart failure nurse specialist
 HFCM,Heart failure and cardiomyopathy,HEFA,Heart failure,either,physical,cardiovascular,snomed_concept,69031000119105,Biventricular cardiac pacemaker present
 HFCM,Heart failure and cardiomyopathy,HOCM,Hypertrophic (obstructive) cardiomyopathy,either,physical,cardiovascular,snomed_concept,89792004,RVH - Right ventricular hypertrophy
-HFCM,Heart failure and cardiomyopathy,HEFA,Heart failure,either,physical,cardiovascular,snomed_concept,88797001,"Heart transplant with complication, without blame"
 HFCM,Heart failure and cardiomyopathy,HEFA,Heart failure,either,physical,cardiovascular,snomed_concept,195112003,Compensated cardiac failure
 HFCM,Heart failure and cardiomyopathy,HEFA,Heart failure,either,physical,cardiovascular,snomed_concept,174802006,Allotransplantation of heart and lung
 HFCM,Heart failure and cardiomyopathy,HOCM,Hypertrophic (obstructive) cardiomyopathy,either,physical,cardiovascular,snomed_concept,428553005,Left ventricular outflow tract myectomy
@@ -91167,7 +91160,6 @@ HFCM,Heart failure and cardiomyopathy,HEFA,Heart failure,either,physical,cardiov
 HFCM,Heart failure and cardiomyopathy,HEFA,Heart failure,either,physical,cardiovascular,snomed_description,2616474015,New York Heart Classification finding
 HFCM,Heart failure and cardiomyopathy,OCMP,Other specified cardiomyopathy,either,physical,cardiovascular,snomed_description,88233016,Primary idiopathic dilated cardiomyopathy
 HFCM,Heart failure and cardiomyopathy,HEFA,Heart failure,either,physical,cardiovascular,snomed_description,2956568019,Right ventricular cardiac dysfunction
-HFCM,Heart failure and cardiomyopathy,HEFA,Heart failure,either,physical,cardiovascular,snomed_description,147234011,"Heart transplant with complication, without blame"
 HFCM,Heart failure and cardiomyopathy,HEFA,Heart failure,either,physical,cardiovascular,snomed_description,2548656015,Right ventricular systolic dysfunction
 HFCM,Heart failure and cardiomyopathy,HEFA,Heart failure,either,physical,cardiovascular,snomed_description,3973646010,Low output heart failure due to and following Fontan operation
 HFCM,Heart failure and cardiomyopathy,HEFA,Heart failure,either,physical,cardiovascular,snomed_description,2196891000000110,CRT - cardiac resynchronisation therapy
@@ -106019,7 +106011,6 @@ LIVR,Chronic liver disease,LIVR,Chronic liver disease,either,physical,gastrointe
 LIVR,Chronic liver disease,LIVR,Chronic liver disease,either,physical,gastrointestinal,snomed_concept,61977001,Chronic viral hepatitis B
 LIVR,Chronic liver disease,LIVR,Chronic liver disease,either,physical,gastrointestinal,snomed_concept,235881000,Alcoholic hepatic failure
 LIVR,Chronic liver disease,LIVR,Chronic liver disease,either,physical,gastrointestinal,snomed_concept,236004002,Hepatic ascites
-LIVR,Chronic liver disease,LIVR,Chronic liver disease,either,physical,gastrointestinal,snomed_concept,88797001,"Liver transplant with complication, without blame"
 LIVR,Chronic liver disease,LIVR,Chronic liver disease,either,physical,gastrointestinal,snomed_concept,213231008,Hepatorenal syndrome as a complication of care
 LIVR,Chronic liver disease,LIVR,Chronic liver disease,either,physical,gastrointestinal,snomed_concept,716203000,Decompensated cirrhosis
 LIVR,Chronic liver disease,LIVR,Chronic liver disease,either,physical,gastrointestinal,snomed_concept,79720007,Chronic nonalcoholic liver disease
@@ -106475,7 +106466,6 @@ LIVR,Chronic liver disease,LIVR,Chronic liver disease,either,physical,gastrointe
 LIVR,Chronic liver disease,LIVR,Chronic liver disease,either,physical,gastrointestinal,snomed_description,7302012,Hepatitis in viral diseases EC
 LIVR,Chronic liver disease,LIVR,Chronic liver disease,either,physical,gastrointestinal,snomed_description,270228010,Orthotopic liver transplant
 LIVR,Chronic liver disease,LIVR,Chronic liver disease,either,physical,gastrointestinal,snomed_description,3956579011,Assessment using Model for End-stage Liver Disease
-LIVR,Chronic liver disease,LIVR,Chronic liver disease,either,physical,gastrointestinal,snomed_description,147234011,"Liver transplant with complication, without blame"
 LIVR,Chronic liver disease,LIVR,Chronic liver disease,either,physical,gastrointestinal,snomed_description,268812014,Open operation on oesophageal varices
 LIVR,Chronic liver disease,LIVR,Chronic liver disease,either,physical,gastrointestinal,snomed_description,3527364013,Transplanted liver present
 LIVR,Chronic liver disease,LIVR,Chronic liver disease,either,physical,gastrointestinal,snomed_description,353563015,"Liver anomaly, unspecified"
@@ -189262,7 +189252,6 @@ VALV,Valvular heart disease,UVAL,Unspecified valvular heart disease,either,physi
 VALV,Valvular heart disease,UVAL,Unspecified valvular heart disease,either,physical,cardiovascular,snomed_concept,204368006,Subvalvular stenosis
 VALV,Valvular heart disease,PUST,Pulmonary stenosis,either,physical,cardiovascular,snomed_concept,83187002,Closed pulmonary valvotomy
 VALV,Valvular heart disease,PUST,Pulmonary stenosis,either,physical,cardiovascular,snomed_concept,384441000000101,Percutaneous transluminal pulmonary valvotomy and valvuloplasty
-VALV,Valvular heart disease,UVAL,Unspecified valvular heart disease,either,physical,cardiovascular,snomed_concept,88797001,"Implant of heart valve prosthesis + complication, no blame"
 VALV,Valvular heart disease,UVAL,Unspecified valvular heart disease,either,physical,cardiovascular,snomed_concept,174960002,Revision of plastic repair of mitral valve
 VALV,Valvular heart disease,UVAL,Unspecified valvular heart disease,either,physical,cardiovascular,snomed_concept,11851006,Mitral valve disorder
 VALV,Valvular heart disease,UVAL,Unspecified valvular heart disease,either,physical,cardiovascular,snomed_concept,386727004,Percutaneous transluminal valvotomy
@@ -189861,7 +189850,6 @@ VALV,Valvular heart disease,AOST,Aortic stenosis,either,physical,cardiovascular,
 VALV,Valvular heart disease,AOST,Aortic stenosis,either,physical,cardiovascular,snomed_description,2720621000000114,TAVI - transcatheter aortic valve implantation
 VALV,Valvular heart disease,TRST,Tricuspid stenosis,either,physical,cardiovascular,snomed_description,1228441015,Congenital tricuspid stenosis
 VALV,Valvular heart disease,UVAL,Unspecified valvular heart disease,either,physical,cardiovascular,snomed_description,270925017,Xenograft replacement of mitral valve
-VALV,Valvular heart disease,UVAL,Unspecified valvular heart disease,either,physical,cardiovascular,snomed_description,147234011,"Implant of heart valve prosthesis + complication, no blame"
 VALV,Valvular heart disease,AOST,Aortic stenosis,either,physical,cardiovascular,snomed_description,3891764012,Moderate aortic valve stenosis
 VALV,Valvular heart disease,UVAL,Unspecified valvular heart disease,either,physical,cardiovascular,snomed_description,300013013,Other multiple valve diseases
 VALV,Valvular heart disease,UVAL,Unspecified valvular heart disease,either,physical,cardiovascular,snomed_description,2695279012,Replacement of aortic root using pulmonary valve autograft with right ventricle to pulmonary artery valved conduit
